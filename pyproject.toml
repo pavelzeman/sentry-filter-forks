@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentry-fork-triage"
+version = "0.1.0"
+description = "Automated triage tool for identifying Sentry issues from forked Mattermost deployments"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Pavel Zeman", email = "pavel.zeman@mattermost.com"},
+]
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+sentry-fork-triage = "sentry_fork_triage.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sentry_fork_triage*"]
