@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sentry-fork-triage"
+name = "sentry-filter-forks"
 version = "0.1.0"
 description = "Automated triage tool for identifying Sentry issues from forked Mattermost deployments"
 readme = "README.md"
@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [project.scripts]
-sentry-fork-triage = "sentry_fork_triage.cli:main"
+sentry-filter-forks = "sentry_fork_triage.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["sentry_fork_triage*"]

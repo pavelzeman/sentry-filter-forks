@@ -1,4 +1,4 @@
-# sentry-fork-triage
+# sentry-filter-forks
 
 Automated triage tool for identifying Sentry issues originating from forked Mattermost deployments.
 
@@ -58,8 +58,8 @@ This repository implements **Option 3** â€” an automated triage tool that scans 
 
 ```bash
 # Clone the repository
-git clone https://github.com/pavelzeman/sentry-fork-triage.git
-cd sentry-fork-triage
+git clone https://github.com/pavelzeman/sentry-filter-forks.git
+cd sentry-filter-forks
 
 # Install dependencies
 pip install -r requirements.txt
@@ -166,7 +166,7 @@ An issue is flagged if any single heuristic triggers (scores are not additive â€
 ```
 $ python -m sentry_fork_triage --dry-run --verbose
 
-sentry-fork-triage v0.1.0
+sentry-filter-forks v0.1.0
 ==========================
 Scanning org: mattermost-mr
 Projects: mattermost-server, mattermost-desktop, mattermost-mobile-ios, mattermost-mobile-android

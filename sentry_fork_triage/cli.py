@@ -1,4 +1,4 @@
-"""CLI entry point for sentry-fork-triage."""
+"""CLI entry point for sentry-filter-forks."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ DEFAULT_ORG = "mattermost-mr"
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        prog="sentry-fork-triage",
+        prog="sentry-filter-forks",
         description="Identify and triage Sentry issues from forked Mattermost deployments.",
     )
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -99,7 +99,7 @@ def main(argv: list[str] | None = None) -> None:
         print("Error: GitHub token required. Set GITHUB_TOKEN or use --github-token.", file=sys.stderr)
         sys.exit(1)
 
-    print(f"sentry-fork-triage v{__version__}")
+    print(f"sentry-filter-forks v{__version__}")
     print("=" * 40)
     print(f"Scanning org: {args.sentry_org}")
     print(f"Projects: {', '.join(args.projects)}")
